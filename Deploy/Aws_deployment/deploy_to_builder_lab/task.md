@@ -14,4 +14,4 @@ you already did for the multicomponent Flask application.
 We also recommend you look at the AWS CodeDeploy service and try to deploy your application with it.
 It is not covered by the AWS Free Tier, but it is totally affordable.
 
-Follow the instructions in the guides: [Deploying Software to Amazon EC2 with AWS CodeDeploy](https://github.com/jetbrains-academy/skillpath-aws-freetier-labs-instruction/blob/main/Deploying%20Software%20to%20Amazon%20EC2%20with%20AWS%20CodeDeploy.md).
+Follow the instructions in the guide: [Deploying Software to Amazon EC2 with AWS CodeDeploy](https://github.com/jetbrains-academy/skillpath-aws-freetier-labs-instruction/blob/main/Deploying%20Software%20to%20Amazon%20EC2%20with%20AWS%20CodeDeploy.md).
